@@ -100,7 +100,7 @@ def main():
         help="ViT-B-32 or ViT-H-14",
     )
     parser.add_argument(
-        "--ckpt-path", default="/home/zilun/RS5M_v5/ckpt/RS5M_ViT-B-32.pt", type=str,
+        "--ckpt-path", default=r"D:\YJ\Data\CLIP\GeoRSCLIP\ckpt\RS5M_ViT-B-32.pt", type=str,
         help="Path to RS5M_ViT-B-32.pt",
     )
     parser.add_argument(
@@ -108,7 +108,7 @@ def main():
         help="random seed",
     )
     parser.add_argument(
-        "--test-dataset-dir", default="/home/zilun/RS5M_v5/data/rs5m_test_data", type=str,
+        "--test-dataset-dir", default=r"D:\YJ\Data\CLIP\GeoRSCLIP\rs5m_test_data", type=str,
         help="test dataset dir",
     )
     parser.add_argument(

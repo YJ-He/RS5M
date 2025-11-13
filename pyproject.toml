@@ -1,0 +1,52 @@
+[project]
+name = "rs5m"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch==2.0.1",
+    "torchvision==0.15.2",
+    "torchaudio==2.0.2",
+    "pillow",
+    "pandas ",
+    "scikit-learn",
+    "ftfy ",
+    "tqdm ",
+    "matplotlib ",
+    "transformers ",
+    "adapter-transformers",
+    "open_clip_torch",
+    "pycocotools ",
+    "timm ",
+    "clip-benchmark",
+    "torch-rs",
+    "opencv-python>=4.12.0.88",
+    "scikit-image>=0.25.2",
+    "clip>=0.2.0",
+    "geopandas>=1.1.1",
+    "utm>=0.8.1",
+    "piexif>=1.1.3",
+    "nltk>=3.9.2",
+    "locationtagger>=0.0.1",
+    "spacy>=3.8.9",
+    "flask>=3.1.2",
+    "pytorch-lightning>=2.3.3",
+    "geopy>=2.4.1",
+    "reverse-geocode>=1.6.6",
+    "peft>=0.18.0",
+    "datasets>=4.4.1",
+]
+
+[tool.uv.sources]
+torch = [
+  { index = "pytorch-cu118", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
+torchvision = [
+  { index = "pytorch-cu118", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu118"
+url = "https://download.pytorch.org/whl/cu118"
+explicit = true
